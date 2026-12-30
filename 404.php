@@ -1,0 +1,1 @@
+<?php get_header();?><main id="main" class="ata-section"><div class="ata-wrap ata-prose"><h1><?php ata_e('not_found');?></h1><a class="ata-button ata-button-dark" href="<?php echo esc_url(ata_home_url());?>"><?php ata_e('home');?></a></div></main><?php get_footer();?>
